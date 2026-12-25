@@ -30,7 +30,7 @@ and produce the manuscript's supplementary tables and figures.
    workDir <- ''   # e.g. '~/Downloads/final-analyses/'
    ```
 
-   (`statistics_allfROIs_20260811.R` and `make_TableS1.R` expect a **trailing
+   (`statistics_allfROIs_20261222.R` and `make_TableS1.R` expect a **trailing
    slash**; `barPlots_20260728.R` expects **no** trailing slash — see the comment
    on each line.)
 
@@ -43,7 +43,7 @@ All other paths (`data/`, `results/`, `plots/`) are derived from `workDir`.
 ```
 final-analyses/
 ├── code/
-│   ├── statistics_allfROIs_20260811.R   main analysis (run this first)
+│   ├── statistics_allfROIs_20261222.R   main analysis (run this first)
 │   ├── load_fROI_data.R                 helper: assembles the data frame (sourced by the others)
 │   ├── barPlots_20260728.R              per-fROI condition bar plots
 │   └── make_TableS1.R                   participant-count table (Table S1)
@@ -63,11 +63,11 @@ final-analyses/
 
 | Script | Produces |
 |---|---|
-| `statistics_allfROIs_20260811.R` | Face-selectivity designations; `faceSelect_statistics*.txt`; Table S3 (face selectivity), Table S4 (experiment ANOVAs), Tables S5–S29 (per-region planned contrasts, in `results/contrasts/`); hierarchical-clustering dendrogram (`plots/hierarchicalClustering.png`) |
+| `statistics_allfROIs_20261222.R` | Face-selectivity designations; `faceSelect_statistics*.txt`; Table S3 (face selectivity), Table S4 (experiment ANOVAs), Tables S5–S29 (per-region planned contrasts, in `results/contrasts/`); hierarchical-clustering dendrogram (`plots/hierarchicalClustering.png`) |
 | `make_TableS1.R` | Table S1 (participant counts per condition per dataset) |
 | `barPlots_20260728.R` | Per-fROI condition bar plots (`plots/roiPlots/`, `plots/roiPlots_normed/`) |
 
-`statistics_allfROIs_20260811.R` and `barPlots_20260728.R` both `source()`
+`statistics_allfROIs_20261222.R` and `barPlots_20260728.R` both `source()`
 `load_fROI_data.R`, so it does not need to be run on its own.
 
 ---
